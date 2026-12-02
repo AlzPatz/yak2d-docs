@@ -198,7 +198,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Create a Camera for use in 2D drawing operations</p>
+  <div class="markdown level1 summary"><p>Create a Camera for use in 2D drawing operations
+A zero virtual resolution width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -209,13 +210,13 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>virtualResolutionWidth</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
-    <dd><p>The Camera's view window 'pixel' width in terms of the global coordinate system</p>
+    <dd><p>The Camera's view window 'pixel' width in terms of the global coordinate system. Zero throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </dd>
     <dt><code>virtualResolutionHeight</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
-    <dd><p>The Camera's view window 'pixel' height in terms of the global coordinate system</p>
+    <dd><p>The Camera's view window 'pixel' height in terms of the global coordinate system. Zero throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The Camera's view window world-view zoom factor</p>
+    <dd><p>The Camera's view window world-view zoom factor. A zoom &lt;= 0 is replaced with 1</p>
 </dd>
   </dl>
 
@@ -242,7 +243,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Create a Camera for use in 3D rendering operations. Left-handed coordinate system</p>
+  <div class="markdown level1 summary"><p>Create a Camera for use in 3D rendering operations. Right-handed coordinate system (+z towards the viewer)</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -262,7 +263,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>A unit vector describing the direction that is 'up' relative to the Camera view</p>
 </dd>
     <dt><code>fieldOfViewDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>Horizontal field of view angle in degress&quot;</p>
+    <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Aspect ratio of camera's viewport (width / height)&quot;</p>
@@ -298,7 +299,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy all cameras (2D and 3D)</p>
+  <div class="markdown level1 summary"><p>Destroy all cameras (2D and 3D)
+The destroy takes effect at the end of the frame: until then the counts do not drop and the ids still resolve</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -325,7 +327,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy all 2D cameras</p>
+  <div class="markdown level1 summary"><p>Destroy all 2D cameras
+The destroy takes effect at the end of the frame: until then the counts do not drop and the ids still resolve</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -352,7 +355,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy all 3D cameras</p>
+  <div class="markdown level1 summary"><p>Destroy all 3D cameras
+The destroy takes effect at the end of the frame: until then the counts do not drop and the ids still resolve</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -379,7 +383,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy an existing Camera</p>
+  <div class="markdown level1 summary"><p>Destroy an existing Camera
+The destroy takes effect at the end of the frame: until then the counts do not drop and the id still resolves</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -412,7 +417,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy an existing Camera</p>
+  <div class="markdown level1 summary"><p>Destroy an existing Camera
+The destroy takes effect at the end of the frame: until then the counts do not drop and the id still resolves</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -842,7 +848,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
   </dl>
 
@@ -881,7 +887,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
   </dl>
 
@@ -920,7 +926,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
     <dt><code>up</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector2">Vector2</a></dt>
     <dd><p>A unit vector pointing in the upwards direction of the camera</p>
@@ -962,7 +968,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
     <dt><code>angle</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Angle in RADIANS representing a clockwise rotation from the positive Y axis direction</p>
@@ -1004,7 +1010,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
     <dt><code>up</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector2">Vector2</a></dt>
     <dd><p>A unit vector pointing in the upwards direction of the camera</p>
@@ -1046,7 +1052,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The world position to use as the camera's focus point</p>
 </dd>
     <dt><code>zoom</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The camera's world zoom factor</p>
+    <dd><p>The camera's world zoom factor. A zoom &lt;= 0 is ignored (the current zoom is kept)</p>
 </dd>
     <dt><code>angle</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Angle in RADIANS representing a clockwise rotation from the positive Y axis direction</p>
@@ -1215,7 +1221,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Set a Camera's view window dimensions in terms of the global coordinate system</p>
+  <div class="markdown level1 summary"><p>Set a Camera's view window dimensions in terms of the global coordinate system
+A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -1254,7 +1261,8 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/ICameras.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Set a Camera's view window dimensions in terms of the global coordinate system</p>
+  <div class="markdown level1 summary"><p>Set a Camera's view window dimensions in terms of the global coordinate system
+A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -1307,7 +1315,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The id key of the camera to modify</p>
 </dd>
     <dt><code>fovDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>Horizontal field of view angle in DEGREES&quot;</p>
+    <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Aspect ratio of camera's viewport (width / height)&quot;</p>
@@ -1352,7 +1360,7 @@ Interface ICameras  <a class="header-action link-secondary" title="View source" 
     <dd><p>The camera to modify</p>
 </dd>
     <dt><code>fovDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>Horizontal field of view angle in degress&quot;</p>
+    <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Aspect ratio of camera's viewport (width / height)&quot;</p>

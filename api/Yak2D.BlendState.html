@@ -120,8 +120,8 @@ Enum BlendState  <a class="header-action link-secondary" title="View source" hre
     <dt id="Yak2D_BlendState_AdditiveAlpha"><code>AdditiveAlpha = 2</code></dt>
   
   <dd><p>Source pixel is added to destination based on the source alpha channel
-Desintation[RGB] = Destination[RGB] + (Source[RGB] * Source[A])
-Destination[A] = 1.0 + Source[A]</p>
+Destination[RGB] = Destination[RGB] + (Source[RGB] * Source[A])
+Destination[A] = Destination[A] + (Source[A] * Source[A])</p>
 </dd>
     <dt id="Yak2D_BlendState_AdditiveComponentWise"><code>AdditiveComponentWise = 3</code></dt>
   

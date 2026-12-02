@@ -146,7 +146,7 @@ The user should call Update() and Draw() to evolve and display the collection</p
     <dd><p>The coordinate space (world or screen) that the distortion object should be drawn in</p>
 </dd>
     <dt><code>durationInSeconds</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
-    <dd><p>The length of a single cycle</p>
+    <dd><p>The length of a single cycle in seconds; must be greater than 0; a non-positive value throws <a class="xref" href="Yak2D.Yak2DException.html">Yak2DException</a></p>
 </dd>
     <dt><code>texture</code> <a class="xref" href="Yak2D.ITexture.html">ITexture</a></dt>
     <dd><p>The texture reference</p>
@@ -158,10 +158,10 @@ The user should call Update() and Draw() to evolve and display the collection</p
     <dd><p>The textured quad's final position, position is interpolated from init to final over the cycle</p>
 </dd>
     <dt><code>initSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector2">Vector2</a></dt>
-    <dd><p>Quad (square) dimensions at the start of a cycle</p>
+    <dd><p>Quad width and height at the start of a cycle</p>
 </dd>
     <dt><code>finalSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector2">Vector2</a></dt>
-    <dd><p>Quad (square) dimensions at the end of a cycle, the size is interpolated over the cycle</p>
+    <dd><p>Quad width and height at the end of a cycle, the size is interpolated over the cycle</p>
 </dd>
     <dt><code>initIntensity</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Drawn intensity of texture at the start of a cycle</p>

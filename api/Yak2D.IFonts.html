@@ -128,7 +128,8 @@ Interface IFonts  <a class="header-action link-secondary" title="View source" hr
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IFonts.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Returns the number of user fonts currently loaded</p>
+  <div class="markdown level1 summary"><p>Returns the number of user fonts currently loaded
+Destroyed fonts are still counted until the end of the frame</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -164,7 +165,8 @@ Interface IFonts  <a class="header-action link-secondary" title="View source" hr
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IFonts.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy all the user fonts</p>
+  <div class="markdown level1 summary"><p>Destroy all the user fonts
+Takes effect at the end of the frame: until then the count does not drop and the id still resolves</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -191,7 +193,8 @@ Interface IFonts  <a class="header-action link-secondary" title="View source" hr
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IFonts.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy a user font</p>
+  <div class="markdown level1 summary"><p>Destroy a user font
+Takes effect at the end of the frame: until then the count does not drop and the id still resolves</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -224,7 +227,8 @@ Interface IFonts  <a class="header-action link-secondary" title="View source" hr
   <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IFonts.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Destroy a user font</p>
+  <div class="markdown level1 summary"><p>Destroy a user font
+Takes effect at the end of the frame: until then the count does not drop and the id still resolves</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
