@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="Yak2D_IServices" data-uid="Yak2D.IServices" class="text-break">
-Interface IServices  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface IServices</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -121,11 +128,11 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 </h2>
 
 
-  <a id="Yak2D_IServices_Backend_" data-uid="Yak2D.IServices.Backend*"></a>
+  <a id="Yak2D_IServices_Backend_" data-uid="Yak2D.IServices.Backend*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Backend" data-uid="Yak2D.IServices.Backend">
-  Backend
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Backend</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Platform API operations</p>
@@ -153,11 +160,11 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 
 
 
-  <a id="Yak2D_IServices_Cameras_" data-uid="Yak2D.IServices.Cameras*"></a>
+  <a id="Yak2D_IServices_Cameras_" data-uid="Yak2D.IServices.Cameras*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Cameras" data-uid="Yak2D.IServices.Cameras">
-  Cameras
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Cameras</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Camera Operations: Creation, Configuration and Destruction
@@ -187,11 +194,11 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 
 
 
-  <a id="Yak2D_IServices_Display_" data-uid="Yak2D.IServices.Display*"></a>
+  <a id="Yak2D_IServices_Display_" data-uid="Yak2D.IServices.Display*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Display" data-uid="Yak2D.IServices.Display">
-  Display
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Display</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Display / Window Operations: Resolution, Position, Title, State</p>
@@ -219,43 +226,11 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 
 
 
-  <a id="Yak2D_IServices_FPS_" data-uid="Yak2D.IServices.FPS*"></a>
-
-  <h3 id="Yak2D_IServices_FPS" data-uid="Yak2D.IServices.FPS">
-  FPS
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Provides current per-second rates for update and draw/render iteration loops</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">IFps FPS { get; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="Yak2D.IFps.html">IFps</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-  <a id="Yak2D_IServices_Fonts_" data-uid="Yak2D.IServices.Fonts*"></a>
+  <a id="Yak2D_IServices_Fonts_" data-uid="Yak2D.IServices.Fonts*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Fonts" data-uid="Yak2D.IServices.Fonts">
-  Fonts
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Fonts</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Font Operations: Load, Destroy and Count</p>
@@ -283,11 +258,43 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 
 
 
-  <a id="Yak2D_IServices_Helpers_" data-uid="Yak2D.IServices.Helpers*"></a>
+  <a id="Yak2D_IServices_FPS_" data-uid="Yak2D.IServices.FPS*" data-overload></a>
+
+  <h3 id="Yak2D_IServices_FPS" data-uid="Yak2D.IServices.FPS">
+    <span dir="auto">FPS</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Provides current per-second rates for update and draw/render iteration loops</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IFps FPS { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Yak2D.IFps.html">IFps</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Yak2D_IServices_Helpers_" data-uid="Yak2D.IServices.Helpers*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Helpers" data-uid="Yak2D.IServices.Helpers">
-  Helpers
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Helpers</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Helper objects to support / simplify rendering stages</p>
@@ -315,11 +322,11 @@ Interface IServices  <a class="header-action link-secondary" title="View source"
 
 
 
-  <a id="Yak2D_IServices_Input_" data-uid="Yak2D.IServices.Input*"></a>
+  <a id="Yak2D_IServices_Input_" data-uid="Yak2D.IServices.Input*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Input" data-uid="Yak2D.IServices.Input">
-  Input
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Input</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Input Operations
@@ -348,11 +355,11 @@ Yak2D supports Keyboard, Mouse and Gamepad input</p>
 
 
 
-  <a id="Yak2D_IServices_Stages_" data-uid="Yak2D.IServices.Stages*"></a>
+  <a id="Yak2D_IServices_Stages_" data-uid="Yak2D.IServices.Stages*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Stages" data-uid="Yak2D.IServices.Stages">
-  Stages
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Stages</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Render Stage Operations
@@ -381,11 +388,11 @@ Creation, configuration and destruction of render stages and viewports</p>
 
 
 
-  <a id="Yak2D_IServices_Surfaces_" data-uid="Yak2D.IServices.Surfaces*"></a>
+  <a id="Yak2D_IServices_Surfaces_" data-uid="Yak2D.IServices.Surfaces*" data-overload></a>
 
   <h3 id="Yak2D_IServices_Surfaces" data-uid="Yak2D.IServices.Surfaces">
-  Surfaces
-  <a class="header-action link-secondary" title="View source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Surfaces</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/AlzPatz/yak2d/blob/master/src/Yak2D.Api/Interface/Services/IServices.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>GPU Surface Operations
