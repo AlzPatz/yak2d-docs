@@ -255,7 +255,7 @@ A zero virtual resolution width or height throws <a class="xref" href="Yak2D.Yak
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">ICamera3D CreateCamera3D(Vector3 position, Vector3 lookAt, Vector3 up, float fieldOfViewDegress = 60, float aspectRatio = 1.7777778, float nearPlane = 0.0001, float farPlane = 1000)</code></pre>
+    <pre><code class="lang-csharp hljs">ICamera3D CreateCamera3D(Vector3 position, Vector3 lookAt, Vector3 up, float fieldOfViewDegrees = 60, float aspectRatio = 1.7777778, float nearPlane = 0.0001, float farPlane = 1000)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -269,7 +269,7 @@ A zero virtual resolution width or height throws <a class="xref" href="Yak2D.Yak
     <dt><code>up</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.vector3">Vector3</a></dt>
     <dd><p>A unit vector describing the direction that is 'up' relative to the Camera view</p>
 </dd>
-    <dt><code>fieldOfViewDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dt><code>fieldOfViewDegrees</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
@@ -1313,7 +1313,7 @@ A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Y
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">void SetCamera3DProjection(ulong camera, float fovDegress, float aspectRatio, float nearPlane, float farPlane)</code></pre>
+    <pre><code class="lang-csharp hljs">void SetCamera3DProjection(ulong camera, float fovDegrees, float aspectRatio, float nearPlane, float farPlane)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -1321,7 +1321,7 @@ A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Y
     <dt><code>camera</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint64">ulong</a></dt>
     <dd><p>The id key of the camera to modify</p>
 </dd>
-    <dt><code>fovDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dt><code>fovDegrees</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
@@ -1358,7 +1358,7 @@ A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Y
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">void SetCamera3DProjection(ICamera3D camera, float fovDegress, float aspectRatio, float nearPlane, float farPlane)</code></pre>
+    <pre><code class="lang-csharp hljs">void SetCamera3DProjection(ICamera3D camera, float fovDegrees, float aspectRatio, float nearPlane, float farPlane)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -1366,7 +1366,7 @@ A zero width or height throws <a class="xref" href="Yak2D.Yak2DException.html">Y
     <dt><code>camera</code> <a class="xref" href="Yak2D.ICamera3D.html">ICamera3D</a></dt>
     <dd><p>The camera to modify</p>
 </dd>
-    <dt><code>fovDegress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dt><code>fovDegrees</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd><p>Vertical field of view in degrees</p>
 </dd>
     <dt><code>aspectRatio</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>

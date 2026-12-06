@@ -5485,21 +5485,21 @@ references:
   commentId: T:Yak2D.ICommonOperations
   fullName: Yak2D.ICommonOperations
   nameWithType: ICommonOperations
-- uid: Yak2D.ICommonOperations.DegressToRadians(System.Single)
-  name: DegressToRadians(float)
-  href: api/Yak2D.ICommonOperations.html#Yak2D_ICommonOperations_DegressToRadians_System_Single_
-  commentId: M:Yak2D.ICommonOperations.DegressToRadians(System.Single)
-  name.vb: DegressToRadians(Single)
-  fullName: Yak2D.ICommonOperations.DegressToRadians(float)
-  fullName.vb: Yak2D.ICommonOperations.DegressToRadians(Single)
-  nameWithType: ICommonOperations.DegressToRadians(float)
-  nameWithType.vb: ICommonOperations.DegressToRadians(Single)
-- uid: Yak2D.ICommonOperations.DegressToRadians*
-  name: DegressToRadians
-  href: api/Yak2D.ICommonOperations.html#Yak2D_ICommonOperations_DegressToRadians_
-  commentId: Overload:Yak2D.ICommonOperations.DegressToRadians
-  fullName: Yak2D.ICommonOperations.DegressToRadians
-  nameWithType: ICommonOperations.DegressToRadians
+- uid: Yak2D.ICommonOperations.DegreesToRadians(System.Single)
+  name: DegreesToRadians(float)
+  href: api/Yak2D.ICommonOperations.html#Yak2D_ICommonOperations_DegreesToRadians_System_Single_
+  commentId: M:Yak2D.ICommonOperations.DegreesToRadians(System.Single)
+  name.vb: DegreesToRadians(Single)
+  fullName: Yak2D.ICommonOperations.DegreesToRadians(float)
+  fullName.vb: Yak2D.ICommonOperations.DegreesToRadians(Single)
+  nameWithType: ICommonOperations.DegreesToRadians(float)
+  nameWithType.vb: ICommonOperations.DegreesToRadians(Single)
+- uid: Yak2D.ICommonOperations.DegreesToRadians*
+  name: DegreesToRadians
+  href: api/Yak2D.ICommonOperations.html#Yak2D_ICommonOperations_DegreesToRadians_
+  commentId: Overload:Yak2D.ICommonOperations.DegreesToRadians
+  fullName: Yak2D.ICommonOperations.DegreesToRadians
+  nameWithType: ICommonOperations.DegreesToRadians
 - uid: Yak2D.ICommonOperations.LineAndArrowVertexAndIndicesGenerator(System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.Boolean,System.Boolean,System.Int32,System.Boolean,System.Single,System.Single)
   name: LineAndArrowVertexAndIndicesGenerator(Vector2, Vector2, float, bool, bool, int, bool, float, float)
   href: api/Yak2D.ICommonOperations.html#Yak2D_ICommonOperations_LineAndArrowVertexAndIndicesGenerator_System_Numerics_Vector2_System_Numerics_Vector2_System_Single_System_Boolean_System_Boolean_System_Int32_System_Boolean_System_Single_System_Single_
@@ -8578,18 +8578,6 @@ references:
   commentId: Overload:Yak2D.ISurfaces.CreateRgbaFromData
   fullName: Yak2D.ISurfaces.CreateRgbaFromData
   nameWithType: ISurfaces.CreateRgbaFromData
-- uid: Yak2D.ISurfaces.DestoryAllUserSurfaces
-  name: DestoryAllUserSurfaces()
-  href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestoryAllUserSurfaces
-  commentId: M:Yak2D.ISurfaces.DestoryAllUserSurfaces
-  fullName: Yak2D.ISurfaces.DestoryAllUserSurfaces()
-  nameWithType: ISurfaces.DestoryAllUserSurfaces()
-- uid: Yak2D.ISurfaces.DestoryAllUserSurfaces*
-  name: DestoryAllUserSurfaces
-  href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestoryAllUserSurfaces_
-  commentId: Overload:Yak2D.ISurfaces.DestoryAllUserSurfaces
-  fullName: Yak2D.ISurfaces.DestoryAllUserSurfaces
-  nameWithType: ISurfaces.DestoryAllUserSurfaces
 - uid: Yak2D.ISurfaces.DestroyAllUserRenderTargets
   name: DestroyAllUserRenderTargets()
   href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestroyAllUserRenderTargets
@@ -8602,6 +8590,18 @@ references:
   commentId: Overload:Yak2D.ISurfaces.DestroyAllUserRenderTargets
   fullName: Yak2D.ISurfaces.DestroyAllUserRenderTargets
   nameWithType: ISurfaces.DestroyAllUserRenderTargets
+- uid: Yak2D.ISurfaces.DestroyAllUserSurfaces
+  name: DestroyAllUserSurfaces()
+  href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestroyAllUserSurfaces
+  commentId: M:Yak2D.ISurfaces.DestroyAllUserSurfaces
+  fullName: Yak2D.ISurfaces.DestroyAllUserSurfaces()
+  nameWithType: ISurfaces.DestroyAllUserSurfaces()
+- uid: Yak2D.ISurfaces.DestroyAllUserSurfaces*
+  name: DestroyAllUserSurfaces
+  href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestroyAllUserSurfaces_
+  commentId: Overload:Yak2D.ISurfaces.DestroyAllUserSurfaces
+  fullName: Yak2D.ISurfaces.DestroyAllUserSurfaces
+  nameWithType: ISurfaces.DestroyAllUserSurfaces
 - uid: Yak2D.ISurfaces.DestroyAllUserTextures
   name: DestroyAllUserTextures()
   href: api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestroyAllUserTextures

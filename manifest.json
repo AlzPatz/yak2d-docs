@@ -569,7 +569,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Yak2D.IDistortionCollection",
-      "Summary": "<p sourcefile=\"api/Yak2D.IDistortionCollection.yml\" sourcestartlinenumber=\"1\">A collection used to manage the evolution, position, size, intensity of distortion 'sprites' (textured square quads) over time\nThe user should call Update() and Draw() to evolve and display the collection</p>\n"
+      "Summary": "<p sourcefile=\"api/Yak2D.IDistortionCollection.yml\" sourcestartlinenumber=\"1\">A collection used to manage the evolution, position, size, intensity of distortion 'sprites' (textured quads) over time\nThe user should call Update() and Draw() to evolve and display the collection</p>\n"
     },
     {
       "type": "ManagedReference",
