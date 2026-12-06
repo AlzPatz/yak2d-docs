@@ -328,7 +328,8 @@ private void UpdateRespawn(IServices yak, float seconds)
 private void DrawHud(IDrawing draw)
 {
     // HUD text is in Screen space: (0,0) is the middle of the screen, +Y is up, and the
-    // virtual screen is 960 x 540. A string's position is the top of the text
+    // virtual screen is 960 x 540. A string's position y is the vertical
+    // centre of the first line: the top of the line is fontSize / 2 above y
     var stars = $&quot;Stars {_starsCollected} / {_level.Stars.Count}&quot;;
     draw.DrawString(_hudStage, CoordinateSpace.Screen, stars, Colour.White, 28.0f,
                     new Vector2(-460.0f, 255.0f), TextJustify.Left, 0.5f, 0);

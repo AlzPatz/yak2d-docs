@@ -104,7 +104,8 @@
     draw.DrawString(_drawStage, CoordinateSpace.Screen, &quot;The default font, 32 units high&quot;, Colour.White,
                     32.0f, new Vector2(-440.0f, 230.0f), TextJustify.Left, 0.5f, 0);
 
-    // The position's y is the TOP of the text. x is the left edge, centre or right edge depending on justification
+    // The position's y is the vertical centre of the first line: the top of the line is fontSize / 2 above y.
+    // x is the left edge, centre or right edge depending on justification
     var y = 150.0f;
     draw.DrawString(_drawStage, CoordinateSpace.Screen, &quot;Left&quot;, Colour.LightGreen, 28.0f, new Vector2(0.0f, y), TextJustify.Left, 0.5f, 0);
     draw.DrawString(_drawStage, CoordinateSpace.Screen, &quot;Centre&quot;, Colour.Gold, 28.0f, new Vector2(0.0f, y - 40.0f), TextJustify.Centre, 0.5f, 0);
@@ -115,15 +116,14 @@
     draw.DrawString(_drawStage, CoordinateSpace.Screen, &quot;A loaded font: snappy&quot;, Colour.Orange,
                     56.0f, new Vector2(0.0f, -30.0f), TextJustify.Centre, 0.5f, 0, _snappy);
 
-    // Measuring text, here to draw a box that fits it. The letters hang down from the top position,
-    // with most of the glyph within about 0.2 to 0.9 of the font size below it
+    // Measuring text, here to set the width of a box drawn behind it
     var message = &quot;Measured to fit&quot;;
     var size = 30.0f;
-    var top = new Vector2(0.0f, -150.0f);
+    var position = new Vector2(0.0f, -150.0f);
     var width = draw.MeasureStringLength(message, size);
     draw.Helpers.DrawColouredQuad(_drawStage, CoordinateSpace.Screen, Colour.SteelBlue,
-                                  top - new Vector2(0.0f, 0.55f * size), width + 30.0f, 1.5f * size, 0.6f);
-    draw.DrawString(_drawStage, CoordinateSpace.Screen, message, Colour.White, size, top, TextJustify.Centre, 0.5f, 0);
+                                  position - new Vector2(0.0f, 0.55f * size), width + 30.0f, 1.5f * size, 0.6f);
+    draw.DrawString(_drawStage, CoordinateSpace.Screen, message, Colour.White, size, position, TextJustify.Centre, 0.5f, 0);
 }
 </code></pre>
 <table>
@@ -156,7 +156,7 @@
 </tr>
 <tr>
 <td><code>position</code></td>
-<td>Where the text goes. <strong>Y is the top of the text.</strong> X is the left edge, centre or right edge, depending on <code>justify</code>.</td>
+<td>Where the text goes. <strong>y is the vertical centre of the first line: the top of the line is fontSize / 2 above y.</strong> X is the left edge, centre or right edge, depending on <code>justify</code>.</td>
 </tr>
 <tr>
 <td><code>justify</code></td>

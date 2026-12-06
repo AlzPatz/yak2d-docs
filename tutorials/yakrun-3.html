@@ -508,7 +508,8 @@ private void CollectStars()
 private void DrawHud(IDrawing draw)
 {
     // HUD text is in Screen space: (0,0) is the middle of the screen, +Y is up, and the
-    // virtual screen is 960 x 540. A string's position is the top of the text
+    // virtual screen is 960 x 540. A string's position y is the vertical
+    // centre of the first line: the top of the line is fontSize / 2 above y
     var stars = $&quot;Stars {_starsCollected} / {_level.Stars.Count}&quot;;
     draw.DrawString(_hudStage, CoordinateSpace.Screen, stars, Colour.White, 28.0f,
                     new Vector2(-460.0f, 255.0f), TextJustify.Left, 0.5f, 0);
@@ -533,7 +534,7 @@ private void DrawHud(IDrawing draw)
     }
 }
 </code></pre>
-<p>Text is drawn with <code>DrawString</code>, which submits one textured quad per letter to a draw stage, using yak2D's built-in font. The HUD is in <strong>screen space</strong>: (0,0) is the middle of the screen, the edges are at plus and minus 480 across and 270 up and down, and <strong>the position given is the top of the text</strong>. <code>TextJustify</code> sets whether the x position is the left edge, centre or right edge. See <a href="../articles/text.html">Text</a>.</p>
+<p>Text is drawn with <code>DrawString</code>, which submits one textured quad per letter to a draw stage, using yak2D's built-in font. The HUD is in <strong>screen space</strong>: (0,0) is the middle of the screen, the edges are at plus and minus 480 across and 270 up and down, and for the position given, <strong>y is the vertical centre of the first line: the top of the line is fontSize / 2 above y</strong>. <code>TextJustify</code> sets whether the x position is the left edge, centre or right edge. See <a href="../articles/text.html">Text</a>.</p>
 <h2 id="rendering-the-stages-on-top-of-each-other">Rendering the stages on top of each other</h2>
 <pre><code class="lang-csharp">public void Rendering(IRenderQueue q, IRenderTarget windowRenderTarget)
 {
