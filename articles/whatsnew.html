@@ -97,6 +97,12 @@
 <pre><code class="lang-bash">dotnet add package Yak2D
 </code></pre>
 <p>The full history is in the <a href="https://github.com/AlzPatz/yak2d/commits/master">yak2d repository</a>.</p>
+<h2 id="134">1.3.4</h2>
+<ul>
+<li><strong>Renamed</strong> <code>ISurfaces.DestoryAllUserSurfaces()</code> -&gt; <a class="xref" href="../api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_DestroyAllUserSurfaces">DestroyAllUserSurfaces()</a>. See <a href="surfaces.html">Surfaces</a>.</li>
+<li><strong>Renamed</strong> <code>ICommonOperations.DegressToRadians</code> -&gt; <code>DegreesToRadians</code>.</li>
+<li><strong>Renamed</strong> the camera field of view parameters: <code>CreateCamera3D(..., fieldOfViewDegress, ...)</code> -&gt; <code>fieldOfViewDegrees</code>, and <code>SetCamera3DProjection(..., fovDegress, ...)</code> -&gt; <code>fovDegrees</code> (both overloads). See <a href="cameras.html#3d-cameras">3D cameras</a>.</li>
+</ul>
 <h2 id="131-november-2026">1.3.1 (November 2026)</h2>
 <ul>
 <li><strong>Fixed</strong> loading a texture, or making one with <a class="xref" href="../api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_CreateRgbaFromData_">CreateRgbaFromData()</a> or <a class="xref" href="../api/Yak2D.ISurfaces.html#Yak2D_ISurfaces_CreateFloat32FromData_">CreateFloat32FromData()</a>, with <code>SamplerType.PointMagLinearMin</code> throwing an exception (&quot;slot 1 must be a Sampler&quot;). Render targets already worked with it.</li>
